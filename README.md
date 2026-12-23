@@ -1,72 +1,150 @@
 
-# Hi, I'm Meraz Emon 👋
+<h1 align="center">Hi 👋, I'm Meraz Emon</h1>
 
-### MERN Stack Developer | Full Stack Web App Developer
+<h3 align="center">MERN Stack Developer | Full Stack Web Developer</h3>
 
-I'm a Computer Science and Technology student passionate about building web applications, solving problems, and exploring new technologies.
+<p align="center">
+  Passionate about Programming, Web Development, Problem Solving and Emerging Technologies.
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=md-meraz-emon&label=Profile%20Views&color=10B981&style=flat" alt="Profile Views" />
+</p>
 
-- 💻 Interested in Full Stack Web Application Development.
+---
 
-- 🌱 Currently learning the MERN Stack With Artificial Intelligence integrations-(AI,LLM,ML)
+## 👨‍💻 About Me
 
-- 🎯 Working on real-world web development projects.
+- 🎓 Computer Science & Technology Student.
+- 💻 Interested in Full Stack Web Development.
+- 🌱 Currently learning and building with the MERN Stack.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and LLMs.
+- 🚀 Building practical projects and improving my development skills.
+- 🤝 Open to collaboration and learning opportunities.
 
-- 🤝 Open to learning, collaboration, and opportunities.
+---
 
-## 🛠️ Tech Stack
+## 💻 Programming Languages
 
-(Basic Understanding Of-AI,ML,LLM,)
-Python librarys:- numPy,pandas,matplib....
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php" />
+</p>
 
-- **Frontend:** HTML, CSS, tailwindCss,Gsap,JavaScript,React.js,Next.js
+## 🎨 Frontend Development
 
-- **Backend:** Node.js, Express.js,PHP
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+</p>
 
-- **Databases:** MongoDB, MySQL 
+## ⚙️ Backend Development
 
-- **Tools:** Git, GitHub, VS Code Xampp,
- Postman,MongoDB Clusters,pyCharm, Crisco Packet Tracer.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-- **Other:**  Photoshop, Premiere Pro,After Effect Illustrator,
-Video Editing, Graphics Designing, Motion Graphics Designing, Animation,
+## 🗄️ Database & Storage
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+## 🤖 AI, Machine Learning & Data Science
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AI-Artificial%20Intelligence-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ML-Machine%20Learning-00A86B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-Large%20Language%20Models-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas" />
+  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy" />
+  <img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=for-the-badge" />
+</p>
+
+## 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+- XAMPP
+- Cisco Packet Tracer
+- MongoDB Compass
+- MongoDB Atlas
+- RESTful API Design & Development
+- GSAP Animation
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| Employee Management System | Employee management application |
+| Sticky Notes | Notes management application |
+| Gallery API | Image gallery and API |
+| Canvas Image Editor | Browser-based image editing |
+| Snake Game | JavaScript game |
+| Student Result Management | PHP & MySQL project |
+
+---
 
 ## 📚 Currently Learning
 
 - Advanced React.js
-- Advance REST API Development & Designing 
-- Authentication & Authorization System 
-- MongoDB and Backend Architecture
--trying to understanding about (AI,ML,LLM,BOT,DATA HANDLING AND MANIPULATION WITH EFFICIENT USES)
+- Next.js
+- Node.js & Express.js
+- MongoDB & Database Management
+- REST API Development
+- AI & Large Language Models
 
-## 🔥 several projects of mine
+---
 
-- Employee Management System
-- Sticky Notes Application
-- Gallery API
-- Canvas Image Editor
-- Snake Game
-- Student Result Management System
-- Employee Management System Management System
-- searching algorithms 
-- sorting algorithm 
-- responsive designs 
-- guessing game 
-- basic food app
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=md-meraz-emon&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
+</p>
 
+## 💡 Most Used Languages
 
-## 🎯 Goals
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-meraz-emon&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+</p>
 
-- Become a professional (Expart) Full Stack Application Developer.
+## 🔥 GitHub Streak
 
-- Build meaningful real-world applications.that Will be helpful for the humans.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=md-meraz-emon&theme=tokyonight&hide_border=true" width="100%" />
+</p>
 
-- Contribute to open-source projects.
-- Continuously improve my programming skills.
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/10B981/md-meraz-emon" width="100%" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=md-meraz-emon&theme=algolia&no-frame=true&row=1&column=6" width="100%" />
+</p>
+
+---
 
 ## 🤝 Connect With Me
 
-- GitHub: [md-meraz-emon](https://github.com/md-meraz-emon)
-- LinkedIn: Add your LinkedIn profile URL here
+<p align="left">
+  <a href="https://github.com/md-meraz-emon">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile! Happy Coding! 🚀</b>
+</p>

@@ -38,6 +38,7 @@ Video Editing, Graphics Designing, Motion Graphics Designing, Animation,
 - Advance REST API Development & Designing 
 - Authentication & Authorization System 
 - MongoDB and Backend Architecture
+-trying to understanding about (AI,ML,LLM,BOT,DATA HANDLING AND MANIPULATION WITH EFFICIENT USES)
 
 ## 🔥 several projects of mine
 
@@ -51,6 +52,8 @@ Video Editing, Graphics Designing, Motion Graphics Designing, Animation,
 - searching algorithms 
 - sorting algorithm 
 - responsive designs 
+- guessing game 
+- basic food app
 
 
 
